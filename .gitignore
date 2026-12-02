@@ -1,0 +1,31 @@
+# Frontend dependencies, build output and local WeChat settings
+/frontend/node_modules/
+/frontend/unpackage/
+/frontend/dist/
+project.private.config.json
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.sql.gz
+*.dump
+/backups/
+/backend/backups/
+/backend/*.db
+/backend/*.db-*
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor settings and logs
+.hbuilderx/
+.vscode/
+.idea/
+*.log

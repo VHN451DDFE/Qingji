@@ -1,0 +1,15 @@
+{
+  "name": "轻记",
+  "appid": "wxd05973e4b32a2cb4",
+  "description": "轻记微信小程序",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "vueVersion": "3",
+  "mp-weixin": {
+    "appid": "wxd05973e4b32a2cb4",
+    "libVersion": "3.18.0",
+    "setting": {
+      "urlCheck": true
+    }
+  }
+}
